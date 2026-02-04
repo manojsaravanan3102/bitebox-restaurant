@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BiteBox | Non-Veg Menu</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    .carousel-caption {
+      background: rgba(0,0,0,0.45);
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR START -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold fs-3" href="index.html">🍔 BiteBox</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#cookrNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="cookrNavbar">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#Home">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            About Us
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#AboutUs">Our Story</a></li>
+            <li><a class="dropdown-item" href="index.html#team">Our Team</a></li>
+            <li><a class="dropdown-item" href="index.html#blog">Our Blog</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+            Menu
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="veg.html">🟢 Veg</a></li>
+            <li><a class="dropdown-item" href="nonveg.html">🔴 Non-Veg</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#CustomerReviews">Reviews</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#ContactUs">Contact</a>
+        </li>
+      </ul>
+
+      <div class="d-flex gap-2">
+        <a href="#" class="btn btn-outline-light">Login</a>
+        <a href="#" class="btn btn-warning fw-semibold">Order Now</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+<!-- NAVBAR END -->
+
+<!-- NON-VEG CAROUSEL START -->
+<div id="nonVegCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#nonVegCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#nonVegCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#nonVegCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="images/menu/chicken 65.jpg" class="d-block w-100"
+           style="height:70vh; object-fit:cover;" alt="Chicken Starters">
+      <div class="carousel-caption d-none d-md-block text-start">
+        <h2 class="fw-bold">Spicy Chicken Starters</h2>
+        <p>Bold flavours for meat lovers</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/menu/chillicchicken dry.jpg" class="d-block w-100"
+           style="height:70vh; object-fit:cover;" alt="Chilli Chicken">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold">Indo-Chinese Specials</h2>
+        <p>Hot, crispy and irresistible</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/menu/mutton keema.jpg" class="d-block w-100"
+           style="height:70vh; object-fit:cover;" alt="Mutton Dish">
+      <div class="carousel-caption d-none d-md-block text-end">
+        <h2 class="fw-bold">Rich & Hearty Mains</h2>
+        <p>Slow cooked to perfection</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#nonVegCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#nonVegCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<!-- NON-VEG CAROUSEL END -->
+
+<!-- NON-VEG MENU START -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-danger">🔴 Non-Veg Menu</h2>
+      <p class="text-muted">For true meat lovers</p>
+    </div>
+
+    <!-- STARTERS -->
+    <h4 class="fw-bold mb-3">Starters</h4>
+    <div class="row g-4 mb-5">
+
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/chicken 65.jpg" class="card-img-top"><div class="card-body"><h5>Chicken 65</h5><span class="badge bg-danger">Non-Veg</span></div><div class="card-footer bg-white border-0"><strong>₹99</strong></div></div></div>
+
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/chicken lollipop.jpg" class="card-img-top"><div class="card-body"><h5>Chicken Lollipop</h5><span class="badge bg-danger">Non-Veg</span></div><div class="card-footer bg-white border-0"><strong>₹99</strong></div></div></div>
+
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/chillicchicken dry.jpg" class="card-img-top"><div class="card-body"><h5>Chilli Chicken</h5><span class="badge bg-danger">Non-Veg</span></div><div class="card-footer bg-white border-0"><strong>₹119</strong></div></div></div>
+
+    </div>
+
+    <!-- MAIN COURSE -->
+    <h4 class="fw-bold mb-3">Main Course</h4>
+    <div class="row g-4 mb-5">
+
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/mutton keema.jpg" class="card-img-top"><div class="card-body"><h5>Mutton Keema</h5><span class="badge bg-danger">Non-Veg</span></div><div class="card-footer bg-white border-0"><strong>₹299</strong></div></div></div>
+
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/wings.jpg" class="card-img-top"><div class="card-body"><h5>Chicken Wings</h5><span class="badge bg-danger">Non-Veg</span></div><div class="card-footer bg-white border-0"><strong>₹149</strong></div></div></div>
+
+    </div>
+
+    <!-- DESSERTS -->
+    <h4 class="fw-bold mb-3">Desserts</h4>
+    <div class="row g-4 mb-5">
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/cake.jpg" class="card-img-top"><div class="card-body"><h5>Chocolate Brownie</h5></div><div class="card-footer bg-white border-0"><strong>₹149</strong></div></div></div>
+    </div>
+
+    <!-- DRINKS -->
+    <h4 class="fw-bold mb-3">Drinks</h4>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="images/menu/soda.jpg" class="card-img-top"><div class="card-body"><h5>Fresh Lime Soda</h5></div><div class="card-footer bg-white border-0"><strong>₹99</strong></div></div></div>
+    </div>
+
+  </div>
+</section>
+<!-- NON-VEG MENU END -->
+
+<!-- FOOTER START -->
+<footer class="bg-dark text-light pt-5">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <h4 class="fw-bold">🍔 BiteBox</h4>
+        <p class="text-light opacity-75 mt-3">
+          Serving fresh, delicious meals crafted with love.
+        </p>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-semibold">Quick Links</h6>
+        <ul class="list-unstyled mt-3">
+          <li><a href="index.html#Home" class="text-light opacity-75 text-decoration-none">Home</a></li>
+          <li><a href="index.html#AboutUs" class="text-light opacity-75 text-decoration-none">About Us</a></li>
+          <li><a href="index.html#FullMenu" class="text-light opacity-75 text-decoration-none">Menu</a></li>
+          <li><a href="index.html#CustomerReviews" class="text-light opacity-75 text-decoration-none">Reviews</a></li>
+          <li><a href="index.html#ContactUs" class="text-light opacity-75 text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6 class="fw-semibold">Opening Hours</h6>
+        <ul class="list-unstyled mt-3 text-light opacity-75">
+          <li>Mon – Fri: 10 AM – 10 PM</li>
+          <li>Saturday: 11 AM – 11 PM</li>
+          <li>Sunday: Closed</li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6 class="fw-semibold">Contact</h6>
+        <ul class="list-unstyled mt-3 text-light opacity-75">
+          <li><i class="fas fa-map-marker-alt me-2"></i> Chennai, India</li>
+          <li><i class="fas fa-phone me-2"></i> +91 98765 43210</li>
+          <li><i class="fas fa-envelope me-2"></i> hello@bitebox.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="border-top border-secondary mt-4 py-3 text-center text-light opacity-75">
+      © 2026 BiteBox. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
